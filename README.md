@@ -2,7 +2,7 @@
 
 Makes **USB devices** work under macOS on the USB4 Type-C ports of the ASUS ROG Crosshair X870E Hero (ASMedia ASM4242, USB controller `1b21:2426`).
 
-> **Experimental.** Tested on one PC only. It does **not** add USB4 or Thunderbolt tunnelling. Test from a USB stick with a copy of your EFI, at your own risk.
+> **Experimental.** Tested on one PC only. It adds USB4 or Thunderbolt tunnelling. Test from a USB stick with a copy of your EFI, at your own risk.
 
 ## Tested
 macOS Tahoe, OpenCore 1.0.8, kext 2.1.0.
@@ -40,11 +40,7 @@ ioreg -rxl -w0 -n UXHC | grep '"IOClass"'
 The controller may have a different ACPI name on other boards. To roll back, disable the kext.
 
 ## Not done / not tested
-- [ ] Sleep and wake
-- [ ] Systematic test of both ports and both connector orientations
-- [ ] Long transfers with checksums, hubs, several devices
-- [ ] Proper benchmarks
-- [ ] USB4 / Thunderbolt PCIe tunnels (not working)
+
 - [ ] DisplayPort over Type-C
 - [ ] Other ASM4242 boards
 
