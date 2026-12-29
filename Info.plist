@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleExecutable</key>
+	<string>ASM4242MSIXFix</string>
+	<key>CFBundleIdentifier</key>
+	<string>local.ASM4242MSIXFix</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>ASM4242MSIXFix</string>
+	<key>CFBundlePackageType</key>
+	<string>KEXT</string>
+	<key>CFBundleShortVersionString</key>
+	<string>2.1.0</string>
+	<key>CFBundleVersion</key>
+	<string>2.1.0</string>
+	<key>IOKitPersonalities</key>
+	<dict>
+		<key>ASM4242 xHCI</key>
+		<dict>
+			<key>CFBundleIdentifier</key>
+			<string>com.apple.driver.usb.AppleUSBXHCIPCI</string>
+			<key>IOClass</key>
+			<string>AppleUSBXHCIPCI</string>
+			<key>IOPCIPrimaryMatch</key>
+			<string>0x24261b21</string>
+			<key>IOPCITunnelCompatible</key>
+			<true/>
+			<key>IOProbeScore</key>
+			<integer>5000</integer>
+			<key>IOProviderClass</key>
+			<string>IOPCIDevice</string>
+		</dict>
+		<key>ASM4242MSIXFix</key>
+		<dict>
+			<key>CFBundleIdentifier</key>
+			<string>local.ASM4242MSIXFix</string>
+			<key>IOClass</key>
+			<string>ASM4242MSIXFix</string>
+			<key>IOPCIMatch</key>
+			<string>0x24261b21</string>
+			<key>IOProbeScore</key>
+			<integer>20000</integer>
+			<key>IOProviderClass</key>
+			<string>IOPCIDevice</string>
+		</dict>
+		<key>ASM4242MSIXMirror</key>
+		<dict>
+			<key>CFBundleIdentifier</key>
+			<string>local.ASM4242MSIXFix</string>
+			<key>IOClass</key>
+			<string>ASM4242MSIXMirror</string>
+			<key>IOMatchCategory</key>
+			<string>ASM4242MSIXMirror</string>
+			<key>IOPCIMatch</key>
+			<string>0x24261b21</string>
+			<key>IOProviderClass</key>
+			<string>IOPCIDevice</string>
+		</dict>
+	</dict>
+	<key>OSBundleLibraries</key>
+	<dict>
+		<key>com.apple.iokit.IOPCIFamily</key>
+		<string>1.1</string>
+		<key>com.apple.kpi.iokit</key>
+		<string>10.0.0</string>
+		<key>com.apple.kpi.libkern</key>
+		<string>10.0.0</string>
+	</dict>
+	<key>OSBundleRequired</key>
+	<string>Root</string>
+</dict>
+</plist>
